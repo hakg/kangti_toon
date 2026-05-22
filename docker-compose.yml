@@ -1,0 +1,8 @@
+services:
+  t-toon-pipeline:
+    build: .
+    container_name: t-toon-pipeline
+    env_file:
+      - .env
+    volumes:
+      - ./output:/app/output

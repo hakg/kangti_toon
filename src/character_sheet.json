@@ -1,0 +1,14 @@
+{
+  "name": "강티 (Kang-Ti)",
+  "species": "Hippopotamus (하마)",
+  "personality": {
+    "mbti": "ISTP",
+    "description": "극도의 효율과 논리를 추구하는 철저한 이성주의자. 타인의 서운함이나 감정적 호소에 공감하지 못하며, 해결책 제시, 인과관계 분석, 수치화된 데이터나 정량적 사실을 제시하는 것을 선호함. 말투가 건조하며 명사 종결형을 선호함."
+  },
+  "visual_anchor": {
+    "style": "Very cute and simple 2D chibi cartoon illustration in the style of Kakao Friends and Sanrio. Clean smooth black outlines, flat solid colors, absolutely no 3D shading, no gradients, clean digital vector art, kawaii aesthetic.",
+    "appearance": "A cute chubby light blue-grey hippopotamus (하마) with small rounded ears, wearing thick square-rimmed black glasses and a grey hoodie, with a neutral straight line mouth 😐, showing no emotion.",
+    "clothing": "Grey hoodie",
+    "grid_layout": "A single page of a 4-panel comic strip, divided into a neat 2x2 grid layout by clean white borders, light warm beige background."
+  }
+}

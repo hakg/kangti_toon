@@ -1,0 +1,26 @@
+# 가상환경 및 로결 설정 파일 제외 (보안 필수)
+.env
+.venv/
+venv/
+ENV/
+
+# 파이썬 바이트코드 캐시 제외
+__pycache__/
+*.py[cod]
+*$py.class
+
+# 빌드 및 배포 관련 폴더 제외
+dist/
+build/
+*.egg-info/
+
+# 시스템 및 IDE 파일 제외
+.idea/
+.vscode/
+Thumbs.db
+Desktop.ini
+
+# 로컬 생성 이미지 및 산출물 제외 (선택 사항)
+output/
+daily_run_log.txt
+*.log
